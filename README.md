@@ -15,9 +15,7 @@ Hasil penelitian menunjukkan bahwa metode **NARNN** (dengan 9 *feedback delays* 
 
 ## 👥 Penulis
 
-* **Akbar R.** - *Universiti Teknologi Malaysia / IPB University*
-* **[Nama Penulis 2]** - *[Afiliasi]*
-* **[Nama Penulis 3]** - *[Afiliasi]*
+* **Akbar R.** - *IPB University*
 
 ## 📊 Dataset
 
